@@ -1,0 +1,5 @@
+task_type: classification # 或 regression（预测超载程度）
+n_estimators: 100 # 树的数量
+max_depth: 10 # 树的最大深度
+min_samples_split: 2 # 内部节点再划分所需最小样本数
+random_state: 42

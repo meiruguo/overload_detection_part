@@ -1,0 +1,13 @@
+raw_data_path: "data/raw/vehicle_overload.csv" # 匹配示例数据文件名
+processed_data_path: "data/processed/"
+feature_cols: [
+    "axle_count",
+    "total_weight",
+    "speed",
+    "vehicle_type",
+    "temperature",
+  ] # 特征列
+numeric_cols: ["axle_count", "total_weight", "speed", "temperature"] # 数值特征
+cat_cols: ["vehicle_type"] # 类别特征
+label_col: "is_overload" # 分类任务标签（如需回归可改为overload_ratio）
+test_size: 0.2 # 测试集比例
